@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+floci-data/
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+*.sarif
+*.json
+!package-lock.json
