@@ -13,5 +13,10 @@ node_modules/
 dist/
 build/
 *.sarif
-*.json
 !package-lock.json
+**/node_modules/
+
+# Ignore generated scan reports and test artifacts, keep package manifests
+*.sarif.json
+scan-report.json
+!package.json
